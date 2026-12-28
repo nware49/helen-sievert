@@ -9,7 +9,7 @@ on the site itself, with a link to the original PDF at the bottom.
 
 - **`index.html`**: the front page (masthead, featured banner, previews).
 - **`writing.html`**: the full grid of writing samples.
-- **`newsroom.html`**: journalism (Bourne Enterprise clips).
+- **`newsroom.html`**: journalism (Enterprise and Daily Collegian clips).
 - **`experience.html`** / **`about.html`**: experience and about/contact.
 - **`reading/<slug>.html`**: one readable page per sample (the full text).
 
@@ -51,12 +51,29 @@ card will link straight to the PDF instead of an on-site reading page.
 Set `featured: true` on a piece (and give it a `dek` and `lede`) to rotate it
 through the banner on the front page.
 
-## Adding a Bourne Enterprise (or other) article
+## Adding an Enterprise, Daily Collegian, or other article
 
-Add a block to the **`JOURNALISM`** list in `data.js`. Each clip can link to
-the story online (`url:`) or to a PDF you've uploaded to `writings/` (`file:`).
-Until the first clip is added, the Newsroom page shows a short "coming soon"
-note.
+The Newsroom is built from the text files in **`articles/`**. Don't edit the
+`JOURNALISM` list in `data.js` by hand: it is overwritten by the script below.
+
+1. Add a **`.txt`** file to `articles/` that starts with these lines, then a
+   blank line, then the article with one paragraph per line:
+   ```
+   Title: The Headline
+   Author: HELEN SIEVERT
+   Date: 2022-12-12T13:00:00-04:00
+   URL: https://dailycollegian.com/...
+   Blurb: One-sentence summary (optional)
+   ```
+   Without a `Blurb`, the article's first paragraph is used.
+2. Build its page and update the Newsroom list:
+   ```
+   python3 tools/gen_news.py
+   ```
+3. Commit and push everything it changed (`news/` and `data.js`).
+
+The publication name comes from the web address. For a new outlet, add its
+address to `PUBLICATIONS` near the top of `tools/gen_news.py`.
 
 ---
 
@@ -79,6 +96,9 @@ re-run the workflow from the **Actions** tab.
 - **Contact details** (email and LinkedIn) are placeholders. They live in
   `site.js` (footer) and `about.html`; search for `example.com` and the
   LinkedIn `href="#"` and replace them.
+- **Substack link** (`https://helenofthecape.substack.com`) lives in `site.js`
+  (navigation and footer), `about.html`, and the "On Substack" section of
+  `index.html`. If the address ever changes, update all three.
 - **Portrait**: the About page uses a printed-style placeholder. To use a real
   photo, drop it in an `about/` folder and follow the comment next to
   `about-photo` in `about.html`.

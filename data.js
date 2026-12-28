@@ -19,10 +19,10 @@
    (If you skip step 2, just leave "page" off the block and the card will link
    straight to the PDF instead of an on-site reading page.)
 
-   HOW TO ADD A BOURNE ENTERPRISE (OR OTHER) ARTICLE
-   -------------------------------------------------
-   Add a block to the JOURNALISM list further down. An article can link to a
-   PDF you upload (put it in  writings/ ) OR to the story online (use "url").
+   HOW TO ADD A NEWS ARTICLE (ENTERPRISE, COLLEGIAN, OR OTHER)
+   -----------------------------------------------------------
+   Don't edit the JOURNALISM list by hand: it is rebuilt from  articles/ .
+   See "HOW TO ADD A NEW CLIPPING" further down.
 
    Field guide for a writing sample:
      category : short label shown in small caps  (e.g. "Research Paper")
@@ -146,7 +146,8 @@ window.WRITINGS = [
    ----------------------------------------------------------------------------
    The entries below are generated automatically from the plain-text
    clippings in  articles/ , one .txt per published piece (Title / Author /
-   Date / URL header, blank line, then the article body).
+   Date / URL header, blank line, then the article body). An optional
+   Blurb line in the header sets the newsroom summary.
 
    HOW TO ADD A NEW CLIPPING
    -------------------------
@@ -162,7 +163,8 @@ window.WRITINGS = [
    Each generated entry has: title, publication, date, an optional
    "coauthors" (when the byline includes writers other than Helen), url
    (the original story), page (the on-site news/ page), and blurb (the
-   article's own lede paragraph, used verbatim).
+   Blurb header if there is one, otherwise the article's own lede paragraph,
+   used verbatim).
 
    While this list is empty, the site shows a short "coming soon" note in the
    Newsroom section. As soon as it has an entry, that note is replaced by the
@@ -1514,6 +1516,24 @@ window.JOURNALISM = [
     url: "https://www.capenews.net/falmouth/news/nancy-jack-todd-leaves-legacy-of-ecological-sustainability/article_d1ca26e6-e4ab-4bf4-927b-ef8c588efe52.html",
     page: "news/nancy-jack-todd-leaves-legacy-of-ecological-sustainability.html",
     blurb: "Often called the face of the early environmental movement, Nancy Jack Todd, who co-founded the New Alchemy Institute and Ocean Arks International in Falmouth, died on May 30. She was 87."
+  },
+
+  {
+    title: "The Rippling Impacts of the Russo-Ukrainian War on Civilians",
+    publication: "Massachusetts Daily Collegian",
+    date: "December 12, 2022",
+    url: "https://dailycollegian.com/2022/12/the-rippling-impacts-of-the-russo-ukrainian-war-on-civilians/",
+    page: "news/the-rippling-impacts-of-the-russo-ukrainian-war-on-civilians.html",
+    blurb: "After almost a year of war between Russia and Ukraine, here’s the civilian experience"
+  },
+
+  {
+    title: "Venezuelan Migrants Flown to Martha's Vineyard Face Barriers to Legalization",
+    publication: "Massachusetts Daily Collegian",
+    date: "November 14, 2022",
+    url: "https://dailycollegian.com/2022/11/venezuelan-migrants-flown-to-marthas-vineyard-face-barriers-to-legalization/",
+    page: "news/venezuelan-migrants-flown-to-marthas-vineyard-face-barriers-to-legalization.html",
+    blurb: "Two months after their arrival on Martha’s Vineyard, local politicians discuss the social and legal obstacles the migrants are facing."
   }
 
 // END AUTO-GENERATED

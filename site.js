@@ -15,17 +15,23 @@
   var BASE = window.SITE_BASE || "";
   var PAGE = window.SITE_PAGE || "";
   var YEAR = new Date().getFullYear();
+  var SUBSTACK = "https://helenofthecape.substack.com";
 
+  // Full https:// addresses are treated as outside links and open in a new tab.
   var NAV = [
     ["home",       "Front Page",       "index.html"],
     ["newsroom",   "Newsroom",         "newsroom.html"],
     ["writing",    "Writing",          "writing.html"],
+    ["substack",   "Substack",         SUBSTACK],
     ["experience", "Experience",       "experience.html"],
     ["about",      "About & Contact",  "about.html"]
   ];
 
   function navHtml() {
     return '<nav class="sections">' + NAV.map(function (n) {
+      if (/^https?:/.test(n[2])) {
+        return '<a href="' + n[2] + '" target="_blank" rel="noopener">' + n[1] + ' ↗</a>';
+      }
       var cur = (n[0] === PAGE) ? ' aria-current="page"' : '';
       return '<a href="' + BASE + n[2] + '"' + cur + '>' + n[1] + '</a>';
     }).join("") + '</nav>';
@@ -78,6 +84,7 @@
         '<div class="contact-links">' +
           '<a href="mailto:htsievert@gmail.com">Email</a>' +
           '<a href="https://www.linkedin.com/in/helen-sievert-5b03a2237/" target="_blank" rel="noopener">LinkedIn</a>' +
+          '<a href="' + SUBSTACK + '" target="_blank" rel="noopener">Substack</a>' +
         '</div>' +
         '<p class="colophon">Set in Playfair Display, Source Serif &amp; Oswald · ' +
           'Composed for the web · © ' + YEAR + ' Helen Sievert · All rights reserved</p>' +

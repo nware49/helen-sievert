@@ -205,7 +205,8 @@ section{padding:34px 0}
 .cred-list .txt b{color:var(--ink);font-weight:600}
 
 /* ---------------- READING PAGE (a single writing sample) ---------------- */
-.article{max-width:760px;margin:0 auto;padding:40px 0 8px}
+.article{max-width:812px;margin:0 auto;padding:40px 26px 8px; /* 760px of text plus the 26px side margins */
+  overflow-wrap:break-word} /* let long web addresses in references wrap on phones */
 .article-head{border-bottom:3px double var(--rule);padding-bottom:20px;margin-bottom:26px}
 .article-head .kicker{display:block;margin-bottom:12px}
 .article-head h1{font-family:"Playfair Display",serif;font-weight:900;line-height:1.05;
