@@ -1514,6 +1514,24 @@ window.JOURNALISM = [
     url: "https://www.capenews.net/falmouth/news/nancy-jack-todd-leaves-legacy-of-ecological-sustainability/article_d1ca26e6-e4ab-4bf4-927b-ef8c588efe52.html",
     page: "news/nancy-jack-todd-leaves-legacy-of-ecological-sustainability.html",
     blurb: "Often called the face of the early environmental movement, Nancy Jack Todd, who co-founded the New Alchemy Institute and Ocean Arks International in Falmouth, died on May 30. She was 87."
+  },
+
+   {
+    title: "The Rippling Impacts of the Russo-Ukranian War on Civilans",
+    publication: "Massachusetts Daily Collegian",
+    date: "December 12, 2022",
+    url: "https://dailycollegian.com/2022/12/the-rippling-impacts-of-the-russo-ukrainian-war-on-civilians/",
+    page: "articles/Collegian_russiaukraine.html",
+    blurb: "After almost a year of war between Russia and Ukraine, here’s the civilian experience",
+   },
+   
+   {
+    title: "Venezuelan Migrants Flown to Martha's Vineyard Face Barriers to Legalization",
+    publication: "Massachusetts Daily Collegian",
+    date: "November 14, 2022",
+    url: "https://dailycollegian.com/2022/11/venezuelan-migrants-flown-to-marthas-vineyard-face-barriers-to-legalization/",
+    page: "articles/Collegian_venezuelanmigrants.html",
+    blurb: "Two months after their arrival on Martha’s Vineyard, local politicians discuss the social and legal obstacles the migrants are facing."
   }
 
 // END AUTO-GENERATED
