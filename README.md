@@ -79,6 +79,9 @@ re-run the workflow from the **Actions** tab.
 - **Contact details** (email and LinkedIn) are placeholders. They live in
   `site.js` (footer) and `about.html`; search for `example.com` and the
   LinkedIn `href="#"` and replace them.
+- **Substack link** (`https://helenofthecape.substack.com`) lives in `site.js`
+  (navigation and footer), `about.html`, and the "On Substack" section of
+  `index.html`. If the address ever changes, update all three.
 - **Portrait**: the About page uses a printed-style placeholder. To use a real
   photo, drop it in an `about/` folder and follow the comment next to
   `about-photo` in `about.html`.
